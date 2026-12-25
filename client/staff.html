@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Staff: events and check-in</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="staff.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Events and check-in</h1>
+    <p id="notice" role="status"></p>
+
+    <form id="login">
+      <label>Staff key
+        <input name="key" type="password" autocomplete="off" required>
+      </label>
+      <button>Open</button>
+    </form>
+
+    <div id="desk" hidden>
+      <label id="event-box">Event
+        <select id="event"></select>
+      </label>
+
+      <section id="door" aria-labelledby="door-title" hidden>
+        <h2 id="door-title">Check-in</h2>
+        <div id="answer" role="status" aria-live="assertive" hidden><strong id="answer-title"></strong><span id="answer-text"></span></div>
+        <form id="check">
+          <label>Ticket code
+            <input name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABCD-1234-EFGH-5678" maxlength="40" required>
+          </label>
+          <button>Check in</button>
+        </form>
+        <button id="camera" type="button" class="plain" hidden>Scan with the camera</button>
+        <p id="no-camera" class="small" hidden>This browser cannot read QR codes from the camera. Type the code instead.</p>
+        <video id="video" muted playsinline hidden></video>
+      </section>
+
+      <section id="people-box" aria-labelledby="people-title" hidden>
+        <h2 id="people-title">People</h2>
+        <p id="summary"></p>
+        <p id="visitor-link" class="small"></p>
+        <button id="refresh" type="button" class="plain">Refresh the list</button>
+        <ul id="people"></ul>
+      </section>
+
+      <details id="new-box">
+        <summary>New event</summary>
+        <form id="new">
+          <label>Title<input name="title" maxlength="100" required></label>
+          <label>ID for the link<input name="id" pattern="[a-z0-9][a-z0-9\-]{1,39}" placeholder="summer-meetup" autocapitalize="none" required title="a-z, 0-9 and hyphens"></label>
+          <label>Place<input name="venue" maxlength="150" required></label>
+          <label>Time zone of the event<input name="timeZone" list="zones" required></label>
+          <datalist id="zones"></datalist>
+          <label>Starts, clock time at the event<input name="starts" type="datetime-local" required></label>
+          <label>Ends<input name="ends" type="datetime-local" required></label>
+          <label>Seats<input name="seats" type="number" min="1" max="2000" value="50" required></label>
+          <label>Places on the waiting list<input name="waiting" type="number" min="0" max="500" value="20" required></label>
+          <button>Create event</button>
+        </form>
+      </details>
+    </div>
+  </main>
+</body>
+</html>

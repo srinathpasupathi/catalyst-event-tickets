@@ -1,0 +1,17 @@
+{
+  "name": "catalyst-event-tickets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free event registration with QR tickets on Catalyst by Zoho",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci && npm ci --prefix functions/event_tickets",
+    "dev": "node dev/server.js",
+    "test": "node --test test/*.test.js",
+    "race": "node dev/race.js"
+  },
+  "devDependencies": {
+    "jsqr": "1.4.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "deployment": {
+    "name": "event_tickets",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "STAFF_KEY": "replace-me"
+    }
+  },
+  "execution": {
+    "main": "index.js"
+  }
+}

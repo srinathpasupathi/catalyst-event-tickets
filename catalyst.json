@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "targets": ["event_tickets"],
+    "ignore": [],
+    "source": "functions"
+  },
+  "client": {
+    "source": "client"
+  }
+}
