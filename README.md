@@ -4,6 +4,8 @@ Free event registration on Catalyst by Zoho: a page with a limited number of sea
 
 I work on Catalyst at Zoho. This is my own example, not an official Zoho product.
 
+**About Catalyst by Zoho:** it is an [agent-ready, full-stack cloud](https://catalyst.zoho.com/). One project brings front-end hosting, functions, app hosting, databases, file storage, sign-in, jobs, events and AI services. Coding agents can work with it through [agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html), an [MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) and a [CLI mode without prompts](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/).
+
 - Never more tickets than seats, also when many people register at the same moment.
 - One ticket per email address and event. Pressing Register twice gives the same ticket.
 - A ticket is let in once, also when two people scan it at the same moment.
